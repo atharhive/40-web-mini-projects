@@ -1,0 +1,11 @@
+name: New Mini Project / Enhancement
+description: Suggest an enhancement or new vanilla JavaScript mini-project
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: project_idea
+    attributes:
+      label: Project Concept
+      description: Describe the UI component, animation, or browser API showcased.
+    validations:
+      required: true

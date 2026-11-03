@@ -1,0 +1,17 @@
+name: Bug Report
+description: Report a broken script, layout glitch, or visual bug
+labels: ["bug"]
+body:
+  - type: input
+    id: project_name
+    attributes:
+      label: Which project folder?
+      placeholder: e.g. Animated-Countdown-Timer, Pokedex-and-Pokemon-Finder
+    validations:
+      required: true
+  - type: textarea
+    id: bug_desc
+    attributes:
+      label: Description of the Problem
+    validations:
+      required: true

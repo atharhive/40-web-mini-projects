@@ -1,19 +1,24 @@
-# 🚀 40 Days 40 Projects
+# 🚀 40 Days 40 Web Mini Projects
 
-<table>
-<tr>
-<td>
+> Curated collection of 40 responsive, modern vanilla HTML5, CSS3, and JavaScript web mini-projects.
 
-## 💡 **"Coding is all about making and breaking things."**
+```bash
+git clone https://github.com/atharhive/40-web-mini-projects && cd 40-web-mini-projects && npx serve
+```
 
-</td>
-<td align="right">
+<p align="center">
+  <a href="https://atharhive.github.io/40-web-mini-projects/"><img src="https://img.shields.io/badge/live-demos-0284c7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demos"></a>
+  <a href="https://github.com/atharhive/40-web-mini-projects/releases"><img src="https://img.shields.io/badge/release-v1.0.0-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ed573?style=for-the-badge" alt="MIT License"></a>
+</p>
 
-<img src="https://i.pinimg.com/originals/60/6f/91/606f91894f949b1eabfeed751adcbced.gif" width="200"/>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Projects-40%20Complete-10b981?style=flat-square" alt="40 Projects">
+  <img src="https://img.shields.io/badge/SLA-24h%20Response-8b5cf6?style=flat-square" alt="SLA">
+</p>
 
 ---
 
